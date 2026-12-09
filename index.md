@@ -3,7 +3,7 @@ layout: home
 title: Inicio
 ---
 
-# Hola 👋
+# Hola
 
 Soy estudiante de computación y en este sitio voy a reunir mis proyectos personales y académicos.
 
